@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-border: 0 0% 90%;
+    --color-input: 0 0% 90%;
+    --color-ring: 15 60% 45%;
+    --color-background: 0 0% 100%;
+    --color-foreground: 210 25% 15%;
+    --color-primary: 15 60% 45%;
+    --color-primary-foreground: 0 0% 100%;
+    --color-secondary: 15 55% 35%;
+    --color-secondary-foreground: 0 0% 100%;
+    --color-tertiary: 210 50% 20%;
+    --color-tertiary-foreground: 0 0% 100%;
+    --color-neutral: 36 23% 92%;
+    --color-neutral-foreground: 210 25% 15%;
+    --color-destructive: 0 84% 60%;
+    --color-destructive-foreground: 0 0% 100%;
+    --color-success: 145 45% 35%;
+    --color-success-foreground: 0 0% 100%;
+    --color-warning: 45 90% 45%;
+    --color-warning-foreground: 210 25% 15%;
+    --color-muted: 0 0% 95%;
+    --color-muted-foreground: 0 0% 38%;
+    --color-accent: 36 23% 92%;
+    --color-accent-foreground: 210 25% 15%;
+    --color-popover: 0 0% 100%;
+    --color-popover-foreground: 210 25% 15%;
+    --color-card: 0 0% 100%;
+    --color-card-foreground: 210 25% 15%;
+    
+    --font-sans: "Open Sans", sans-serif;
+    --font-heading: "Poppins", sans-serif;
+    
+    --radius: 0.5rem;
+  }
+  
+  * {
+    @apply border-border;
+  }
+  
+  html,
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans);
+  }
+}
